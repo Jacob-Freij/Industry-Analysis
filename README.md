@@ -146,6 +146,3 @@ python visuals.py
 - Break down Professional, Scientific and Technical Services at the 3-digit NAICS level to test whether the volatility is broad-based or concentrated in specific sub-sectors (e.g., computer systems design).
 
 ---
-
-## Repository
-- [GitHub](https://github.com/Jacob-Freij/Industry-Analysis)
